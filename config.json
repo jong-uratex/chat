@@ -1,0 +1,83 @@
+{
+  "store_hours": {
+    "monday_to_saturday": {
+      "open": "8:00 AM",
+      "close": "6:00 PM"
+    },
+    "sunday": {
+      "open": "9:00 AM",
+      "close": "5:00 PM"
+    }
+  },
+  "contact": {
+    "hotline": "(02) 8888-6800",
+    "smart": "0947-890-8255",
+    "sun": "0932-888-6800",
+    "globe": "0917-624-7787"
+  },
+  "showrooms": [
+    {
+      "location": "Quezon City",
+      "address": "928 Aurora Blvd., Cubao, Quezon City"
+    },
+    {
+      "location": "Makati",
+      "address": "2289 Pasong Tamo Extension, Makati City"
+    },
+    {
+      "location": "Mandaluyong",
+      "address": "530 Shaw Blvd., Mandaluyong City"
+    },
+    {
+      "location": "Manila",
+      "address": "1529 Dapitan St., Sampaloc, Manila"
+    },
+    {
+      "location": "Pasig",
+      "address": "20 Amang Rodriguez Ave., Santolan, Pasig City"
+    },
+    {
+      "location": "Muntinlupa",
+      "address": "KM 23 East Service Road, Sucat, Muntinlupa City"
+    },
+    {
+      "location": "Parañaque",
+      "address": "8260 Dr. A. Santos Ave. (Sucat Road), Parañaque City"
+    },
+    {
+      "location": "Caloocan",
+      "address": "316 Rizal Ave. Ext., Caloocan City"
+    },
+    {
+      "location": "Marikina",
+      "address": "Gil Fernando Ave., San Roque, Marikina City"
+    },
+    {
+      "location": "Pampanga",
+      "address": "McArthur Hi-way, Dolores, City of San Fernando, Pampanga"
+    },
+    {
+      "location": "Cebu",
+      "address": "North Reclamation Area, Cebu City"
+    },
+    {
+      "location": "Davao",
+      "address": "Km. 5 J.P. Laurel Ave., Bajada, Davao City"
+    },
+    {
+      "location": "Cagayan de Oro",
+      "address": "Masterson Ave., Upper Carmen, Cagayan de Oro City"
+    },
+    {
+      "location": "Iloilo",
+      "address": "Benigno Aquino Ave., Mandurriao, Iloilo City"
+    }
+  ],
+  "payment_options": [
+    "credit cards",
+    "cash",
+    "GCash",
+    "checks",
+    "bank transfers"
+  ]
+}
